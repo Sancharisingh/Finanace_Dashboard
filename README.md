@@ -2,6 +2,10 @@
 
 A single-page **finance dashboard** built with **React (Vite)** and **Tailwind CSS v4**. It uses **mock data**, **client-side role simulation**, **Recharts** for visualizations, and **localStorage** for persistence. A small **mock API** layer demonstrates async loading with a simulated network delay.
 
+## Live demo
+
+Deployed on Vercel: **[https://finanace-dashboard-orcin.vercel.app/](https://finanace-dashboard-orcin.vercel.app/)**
+
 ## Quick start
 
 ```bash
