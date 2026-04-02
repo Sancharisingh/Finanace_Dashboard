@@ -1,0 +1,16 @@
+export const initialTransactions = [
+  { id: 1, date: "2026-01-05", amount: 4800, category: "Salary", type: "income", note: "January pay" },
+  { id: 2, date: "2026-01-08", amount: 450, category: "Food", type: "expense", note: "Groceries" },
+  { id: 3, date: "2026-01-12", amount: 120, category: "Transport", type: "expense", note: "Metro" },
+  { id: 4, date: "2026-01-20", amount: 800, category: "Entertainment", type: "expense", note: "Concert" },
+  { id: 5, date: "2026-02-01", amount: 5000, category: "Salary", type: "income", note: "February pay" },
+  { id: 6, date: "2026-02-03", amount: 1200, category: "Food", type: "expense", note: "Dining out" },
+  { id: 7, date: "2026-02-07", amount: 350, category: "Transport", type: "expense", note: "Fuel" },
+  { id: 8, date: "2026-02-14", amount: 2000, category: "Freelance", type: "income", note: "Client project" },
+  { id: 9, date: "2026-02-22", amount: 250, category: "Utilities", type: "expense", note: "Internet" },
+  { id: 10, date: "2026-03-01", amount: 5000, category: "Salary", type: "income", note: "March pay" },
+  { id: 11, date: "2026-03-03", amount: 1200, category: "Food", type: "expense", note: "Groceries" },
+  { id: 12, date: "2026-03-05", amount: 800, category: "Transport", type: "expense", note: "Cab" },
+  { id: 13, date: "2026-03-10", amount: 2000, category: "Freelance", type: "income", note: "Side gig" },
+  { id: 14, date: "2026-03-18", amount: 600, category: "Shopping", type: "expense", note: "Clothes" },
+];
